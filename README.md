@@ -22,14 +22,39 @@ If this list saves you time, a ⭐ helps other developers find it.
 ## Current list
 
 <!-- stats:start -->
-Last update: **2026-11-18 11:05 UTC**. 5,685 proxies from 5 public lists, merged without duplicates (not re-checked here).
+Last update: **2026-12-05 14:35 UTC**. 3,405 proxies from 5 public lists, merged without duplicates. **Collected, not tested:** these are the proxies the sources list, not proxies we found working. 295 of them are listed by two or more sources.
 
 | Protocol | Proxies | File |
 |---|---|---|
-| HTTP | 2,681 | [`proxies/http.txt`](proxies/http.txt) |
-| SOCKS4 | 691 | [`proxies/socks4.txt`](proxies/socks4.txt) |
-| SOCKS5 | 2,313 | [`proxies/socks5.txt`](proxies/socks5.txt) |
-| **All** | **5,685** | [`proxies/all.txt`](proxies/all.txt) |
+| HTTP | 1,986 | [`proxies/http.txt`](proxies/http.txt) |
+| SOCKS4 | 630 | [`proxies/socks4.txt`](proxies/socks4.txt) |
+| SOCKS5 | 789 | [`proxies/socks5.txt`](proxies/socks5.txt) |
+| **All** | **3,405** | [`proxies/all.txt`](proxies/all.txt) |
+
+Top countries of the listed IPs (GeoIP lookup, all 105 in [`proxies/countries/`](proxies/countries)):
+
+| Country | Proxies | File |
+|---|---|---|
+| US | 630 | [`proxies/countries/US.txt`](proxies/countries/US.txt) |
+| ID | 377 | [`proxies/countries/ID.txt`](proxies/countries/ID.txt) |
+| CN | 243 | [`proxies/countries/CN.txt`](proxies/countries/CN.txt) |
+| CA | 192 | [`proxies/countries/CA.txt`](proxies/countries/CA.txt) |
+| VN | 168 | [`proxies/countries/VN.txt`](proxies/countries/VN.txt) |
+| RU | 109 | [`proxies/countries/RU.txt`](proxies/countries/RU.txt) |
+| TR | 98 | [`proxies/countries/TR.txt`](proxies/countries/TR.txt) |
+| DE | 96 | [`proxies/countries/DE.txt`](proxies/countries/DE.txt) |
+| GB | 91 | [`proxies/countries/GB.txt`](proxies/countries/GB.txt) |
+| IN | 85 | [`proxies/countries/IN.txt`](proxies/countries/IN.txt) |
+| PH | 80 | [`proxies/countries/PH.txt`](proxies/countries/PH.txt) |
+| NL | 74 | [`proxies/countries/NL.txt`](proxies/countries/NL.txt) |
+
+| Source | Listed | Only in this source |
+|---|---|---|
+| [iplocate/free-proxy-list](https://github.com/iplocate/free-proxy-list) | 1,106 | 893 |
+| [monosans/proxy-list](https://github.com/monosans/proxy-list) | 873 | 764 |
+| [ProxyScrape/free-proxy-list](https://github.com/ProxyScrape/free-proxy-list) | 760 | 522 |
+| [vakhov/fresh-proxy-list](https://github.com/vakhov/fresh-proxy-list) | 716 | 675 |
+| [Zaeem20/FREE_PROXIES_LIST](https://github.com/Zaeem20/FREE_PROXIES_LIST) | 306 | 256 |
 <!-- stats:end -->
 
 ## Download the free proxy list (TXT, JSON, CSV)
